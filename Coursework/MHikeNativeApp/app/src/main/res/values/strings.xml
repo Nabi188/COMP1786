@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">MHikeNativeApp</string>
+    <string-array name="difficulty_levels">
+        <item>Easy</item>
+        <item>Medium</item>
+        <item>Hard</item>
+        <item>Very Hard</item>
+    </string-array>
+
+    <string-array name="type">
+        <item>Pro</item>
+        <item>Amateur</item>
+    </string-array>
+</resources>
